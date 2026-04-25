@@ -1,9 +1,26 @@
+# Dependencies
 node_modules/
+
+# Env
 .env
-*.db
-backend/uploads/*
-!backend/uploads/.gitkeep
-frontend/dist/
+
+# Logs
+*.log
+
+# OS files
 .DS_Store
 Thumbs.db
-*.log
+
+# Frontend build
+frontend/dist/
+
+# Uploads
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# SQLite database files (IMPORTANT)
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
