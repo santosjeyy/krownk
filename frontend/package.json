@@ -1,0 +1,26 @@
+{
+  "name": "krownk-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.22.0",
+    "axios": "^1.6.7",
+    "lucide-react": "^0.363.0",
+    "three": "^0.163.0",
+    "@react-three/fiber": "^8.16.2",
+    "@react-three/drei": "^9.105.4",
+    "framer-motion": "^11.1.7",
+    "swiper": "^11.0.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "vite": "^5.1.4"
+  }
+}
