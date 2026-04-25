@@ -1,14 +1,7 @@
 import axios from 'axios'
 
-// 🔥 Detecta automaticamente se está local ou em produção
-const API_BASE =
-  import.meta.env.VITE_API_URL ||
-  (window.location.hostname === 'localhost'
-    ? '/api'
-    : 'https://SEU_BACKEND_AQUI.onrender.com/api')
-
 const api = axios.create({
-  baseURL: API_BASE,
+  baseURL: import.meta.env.VITE_API_URL || 'https://krownk-backend.onrender.com/api',
 })
 
 api.interceptors.request.use(cfg => {
